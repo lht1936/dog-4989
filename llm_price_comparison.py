@@ -90,12 +90,111 @@ class LLMProviderDatabase:
         # 百川智能
         self.models.append(ModelInfo(
             provider="百川智能",
+            model_name="baichuan-m3-plus",
+            api_endpoint="https://api.baichuan-ai.com/v1/chat/completions",
+            input_price_per_million=5.0,
+            output_price_per_million=9.0,
+            description="Baichuan-M3-Plus，支持医疗搜索增强",
+            free_quota="新用户免费赠送金",
+            context_window="32K"
+        ))
+        
+        self.models.append(ModelInfo(
+            provider="百川智能",
+            model_name="baichuan-m3",
+            api_endpoint="https://api.baichuan-ai.com/v1/chat/completions",
+            input_price_per_million=10.0,
+            output_price_per_million=30.0,
+            description="Baichuan-M3通用大模型",
+            free_quota="新用户免费赠送金",
+            context_window="32K"
+        ))
+        
+        self.models.append(ModelInfo(
+            provider="百川智能",
+            model_name="baichuan-m2-plus",
+            api_endpoint="https://api.baichuan-ai.com/v1/chat/completions",
+            input_price_per_million=10.0,
+            output_price_per_million=30.0,
+            description="Baichuan-M2-Plus，支持医疗搜索增强",
+            free_quota="新用户免费赠送金",
+            context_window="32K"
+        ))
+        
+        self.models.append(ModelInfo(
+            provider="百川智能",
+            model_name="baichuan-m2",
+            api_endpoint="https://api.baichuan-ai.com/v1/chat/completions",
+            input_price_per_million=2.0,
+            output_price_per_million=20.0,
+            description="Baichuan-M2通用大模型",
+            free_quota="新用户免费赠送金",
+            context_window="32K"
+        ))
+        
+        self.models.append(ModelInfo(
+            provider="百川智能",
             model_name="baichuan4",
             api_endpoint="https://api.baichuan-ai.com/v1/chat/completions",
             input_price_per_million=100.0,
-            output_price_per_million=100.0,
-            description="百川4旗舰模型",
-            free_quota="无",
+            output_price_per_million=0.0,
+            description="百川4旗舰模型，价格包含输入和输出",
+            free_quota="新用户免费赠送金",
+            context_window="32K"
+        ))
+        
+        self.models.append(ModelInfo(
+            provider="百川智能",
+            model_name="baichuan4-turbo",
+            api_endpoint="https://api.baichuan-ai.com/v1/chat/completions",
+            input_price_per_million=15.0,
+            output_price_per_million=0.0,
+            description="百川4 Turbo，价格包含输入和输出",
+            free_quota="新用户免费赠送金",
+            context_window="32K"
+        ))
+        
+        self.models.append(ModelInfo(
+            provider="百川智能",
+            model_name="baichuan4-air",
+            api_endpoint="https://api.baichuan-ai.com/v1/chat/completions",
+            input_price_per_million=0.98,
+            output_price_per_million=0.0,
+            description="百川4 Air，价格包含输入和输出",
+            free_quota="新用户免费赠送金",
+            context_window="32K"
+        ))
+        
+        self.models.append(ModelInfo(
+            provider="百川智能",
+            model_name="baichuan3-turbo",
+            api_endpoint="https://api.baichuan-ai.com/v1/chat/completions",
+            input_price_per_million=12.0,
+            output_price_per_million=0.0,
+            description="百川3 Turbo，价格包含输入和输出",
+            free_quota="新用户免费赠送金",
+            context_window="32K"
+        ))
+        
+        self.models.append(ModelInfo(
+            provider="百川智能",
+            model_name="baichuan3-turbo-128k",
+            api_endpoint="https://api.baichuan-ai.com/v1/chat/completions",
+            input_price_per_million=24.0,
+            output_price_per_million=0.0,
+            description="百川3 Turbo 128K版本，价格包含输入和输出",
+            free_quota="新用户免费赠送金",
+            context_window="128K"
+        ))
+        
+        self.models.append(ModelInfo(
+            provider="百川智能",
+            model_name="baichuan2-turbo",
+            api_endpoint="https://api.baichuan-ai.com/v1/chat/completions",
+            input_price_per_million=8.0,
+            output_price_per_million=0.0,
+            description="百川2 Turbo，价格包含输入和输出",
+            free_quota="新用户免费赠送金",
             context_window="32K"
         ))
         
