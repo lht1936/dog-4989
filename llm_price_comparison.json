@@ -5,11 +5,11 @@
     "模型名称": "baichuan4",
     "接口地址": "https://api.baichuan-ai.com/v1/chat/completions",
     "输入价格(元/百万Token)": 100.0,
-    "输出价格(元/百万Token)": 100.0,
-    "总价格(元/百万Token)": 200.0,
+    "输出价格(元/百万Token)": 0.0,
+    "总价格(元/百万Token)": 100.0,
     "上下文窗口": "32K",
-    "免费额度": "无",
-    "描述": "百川4旗舰模型"
+    "免费额度": "新用户免费赠送金",
+    "描述": "百川4旗舰模型，价格包含输入和输出"
   },
   {
     "排名": 2,
@@ -49,6 +49,30 @@
   },
   {
     "排名": 5,
+    "供应商": "百川智能",
+    "模型名称": "baichuan-m3",
+    "接口地址": "https://api.baichuan-ai.com/v1/chat/completions",
+    "输入价格(元/百万Token)": 10.0,
+    "输出价格(元/百万Token)": 30.0,
+    "总价格(元/百万Token)": 40.0,
+    "上下文窗口": "32K",
+    "免费额度": "新用户免费赠送金",
+    "描述": "Baichuan-M3通用大模型"
+  },
+  {
+    "排名": 6,
+    "供应商": "百川智能",
+    "模型名称": "baichuan-m2-plus",
+    "接口地址": "https://api.baichuan-ai.com/v1/chat/completions",
+    "输入价格(元/百万Token)": 10.0,
+    "输出价格(元/百万Token)": 30.0,
+    "总价格(元/百万Token)": 40.0,
+    "上下文窗口": "32K",
+    "免费额度": "新用户免费赠送金",
+    "描述": "Baichuan-M2-Plus，支持医疗搜索增强"
+  },
+  {
+    "排名": 7,
     "供应商": "月之暗面",
     "模型名称": "kimi-k1.5",
     "接口地址": "https://api.moonshot.cn/v1/chat/completions",
@@ -60,7 +84,7 @@
     "描述": "Kimi K1.5稳定版本"
   },
   {
-    "排名": 6,
+    "排名": 8,
     "供应商": "MiniMax",
     "模型名称": "minimax-m1",
     "接口地址": "https://api.minimax.chat/v1/text/chatcompletion_v2",
@@ -72,7 +96,31 @@
     "描述": "MiniMax推理模型"
   },
   {
-    "排名": 7,
+    "排名": 9,
+    "供应商": "百川智能",
+    "模型名称": "baichuan3-turbo-128k",
+    "接口地址": "https://api.baichuan-ai.com/v1/chat/completions",
+    "输入价格(元/百万Token)": 24.0,
+    "输出价格(元/百万Token)": 0.0,
+    "总价格(元/百万Token)": 24.0,
+    "上下文窗口": "128K",
+    "免费额度": "新用户免费赠送金",
+    "描述": "百川3 Turbo 128K版本，价格包含输入和输出"
+  },
+  {
+    "排名": 10,
+    "供应商": "百川智能",
+    "模型名称": "baichuan-m2",
+    "接口地址": "https://api.baichuan-ai.com/v1/chat/completions",
+    "输入价格(元/百万Token)": 2.0,
+    "输出价格(元/百万Token)": 20.0,
+    "总价格(元/百万Token)": 22.0,
+    "上下文窗口": "32K",
+    "免费额度": "新用户免费赠送金",
+    "描述": "Baichuan-M2通用大模型"
+  },
+  {
+    "排名": 11,
     "供应商": "DeepSeek",
     "模型名称": "deepseek-reasoner",
     "接口地址": "https://api.deepseek.com/v1/chat/completions",
@@ -84,7 +132,19 @@
     "描述": "DeepSeek推理模型"
   },
   {
-    "排名": 8,
+    "排名": 12,
+    "供应商": "百川智能",
+    "模型名称": "baichuan4-turbo",
+    "接口地址": "https://api.baichuan-ai.com/v1/chat/completions",
+    "输入价格(元/百万Token)": 15.0,
+    "输出价格(元/百万Token)": 0.0,
+    "总价格(元/百万Token)": 15.0,
+    "上下文窗口": "32K",
+    "免费额度": "新用户免费赠送金",
+    "描述": "百川4 Turbo，价格包含输入和输出"
+  },
+  {
+    "排名": 13,
     "供应商": "科大讯飞",
     "模型名称": "spark-v4.0",
     "接口地址": "https://spark-api-open.xf-yun.com/v1/chat/completions",
@@ -96,7 +156,19 @@
     "描述": "星火大模型V4.0"
   },
   {
-    "排名": 9,
+    "排名": 14,
+    "供应商": "百川智能",
+    "模型名称": "baichuan-m3-plus",
+    "接口地址": "https://api.baichuan-ai.com/v1/chat/completions",
+    "输入价格(元/百万Token)": 5.0,
+    "输出价格(元/百万Token)": 9.0,
+    "总价格(元/百万Token)": 14.0,
+    "上下文窗口": "32K",
+    "免费额度": "新用户免费赠送金",
+    "描述": "Baichuan-M3-Plus，支持医疗搜索增强"
+  },
+  {
+    "排名": 15,
     "供应商": "DeepSeek",
     "模型名称": "deepseek-chat",
     "接口地址": "https://api.deepseek.com/v1/chat/completions",
@@ -108,7 +180,7 @@
     "描述": "DeepSeek V3.1聊天模型"
   },
   {
-    "排名": 10,
+    "排名": 16,
     "供应商": "阿里云百炼",
     "模型名称": "qwen3-max",
     "接口地址": "https://dashscope.aliyuncs.com/api/v1/services/aigc/text-generation/generation",
@@ -120,7 +192,7 @@
     "描述": "通义千问3 Max，支持Batch调用半价"
   },
   {
-    "排名": 11,
+    "排名": 17,
     "供应商": "阿里云百炼",
     "模型名称": "qwen-max",
     "接口地址": "https://dashscope.aliyuncs.com/api/v1/services/aigc/text-generation/generation",
@@ -132,7 +204,19 @@
     "描述": "通义千问Max，支持Batch调用半价"
   },
   {
-    "排名": 12,
+    "排名": 18,
+    "供应商": "百川智能",
+    "模型名称": "baichuan3-turbo",
+    "接口地址": "https://api.baichuan-ai.com/v1/chat/completions",
+    "输入价格(元/百万Token)": 12.0,
+    "输出价格(元/百万Token)": 0.0,
+    "总价格(元/百万Token)": 12.0,
+    "上下文窗口": "32K",
+    "免费额度": "新用户免费赠送金",
+    "描述": "百川3 Turbo，价格包含输入和输出"
+  },
+  {
+    "排名": 19,
     "供应商": "零一万物",
     "模型名称": "yi-large",
     "接口地址": "https://api.lingyiwanwu.com/v1/chat/completions",
@@ -144,7 +228,7 @@
     "描述": "零一万物大模型"
   },
   {
-    "排名": 13,
+    "排名": 20,
     "供应商": "智谱AI",
     "模型名称": "glm-4",
     "接口地址": "https://open.bigmodel.cn/api/paas/v4/chat/completions",
@@ -156,7 +240,7 @@
     "描述": "GLM-4稳定版本"
   },
   {
-    "排名": 14,
+    "排名": 21,
     "供应商": "阶跃星辰",
     "模型名称": "step-3",
     "接口地址": "https://api.stepfun.com/v1/chat/completions",
@@ -168,7 +252,7 @@
     "描述": "阶跃星辰多模态模型"
   },
   {
-    "排名": 15,
+    "排名": 22,
     "供应商": "MiniMax",
     "模型名称": "minimax-text-01",
     "接口地址": "https://api.minimax.chat/v1/text/chatcompletion_v2",
@@ -180,7 +264,19 @@
     "描述": "MiniMax文本生成模型"
   },
   {
-    "排名": 16,
+    "排名": 23,
+    "供应商": "百川智能",
+    "模型名称": "baichuan2-turbo",
+    "接口地址": "https://api.baichuan-ai.com/v1/chat/completions",
+    "输入价格(元/百万Token)": 8.0,
+    "输出价格(元/百万Token)": 0.0,
+    "总价格(元/百万Token)": 8.0,
+    "上下文窗口": "32K",
+    "免费额度": "新用户免费赠送金",
+    "描述": "百川2 Turbo，价格包含输入和输出"
+  },
+  {
+    "排名": 24,
     "供应商": "字节跳动",
     "模型名称": "doubao-pro-128k",
     "接口地址": "https://ark.cn-beijing.volces.com/api/v3/chat/completions",
@@ -192,7 +288,7 @@
     "描述": "豆包Pro 128K版本"
   },
   {
-    "排名": 17,
+    "排名": 25,
     "供应商": "腾讯云",
     "模型名称": "hunyuan-pro",
     "接口地址": "https://api.hunyuan.cloud.tencent.com/v1/chat/completions",
@@ -204,7 +300,7 @@
     "描述": "腾讯混元Pro版本"
   },
   {
-    "排名": 18,
+    "排名": 26,
     "供应商": "字节跳动",
     "模型名称": "doubao-pro-32k",
     "接口地址": "https://ark.cn-beijing.volces.com/api/v3/chat/completions",
@@ -216,7 +312,19 @@
     "描述": "豆包Pro 32K版本"
   },
   {
-    "排名": 19,
+    "排名": 27,
+    "供应商": "百川智能",
+    "模型名称": "baichuan4-air",
+    "接口地址": "https://api.baichuan-ai.com/v1/chat/completions",
+    "输入价格(元/百万Token)": 0.98,
+    "输出价格(元/百万Token)": 0.0,
+    "总价格(元/百万Token)": 0.98,
+    "上下文窗口": "32K",
+    "免费额度": "新用户免费赠送金",
+    "描述": "百川4 Air，价格包含输入和输出"
+  },
+  {
+    "排名": 28,
     "供应商": "百度智能云",
     "模型名称": "ernie-4.0",
     "接口地址": "https://aip.baidubce.com/rpc/2.0/ai_custom/v1/wenxinworkshop/chat/completions_pro",
@@ -228,7 +336,7 @@
     "描述": "文心一言4.0版本"
   },
   {
-    "排名": 20,
+    "排名": 29,
     "供应商": "百度智能云",
     "模型名称": "ernie-3.5",
     "接口地址": "https://aip.baidubce.com/rpc/2.0/ai_custom/v1/wenxinworkshop/chat/completions",
