@@ -136,9 +136,9 @@ class LLMProviderDatabase:
             provider="百川智能",
             model_name="baichuan4",
             api_endpoint="https://api.baichuan-ai.com/v1/chat/completions",
-            input_price_per_million=100.0,
-            output_price_per_million=0.0,
-            description="百川4旗舰模型，价格包含输入和输出",
+            input_price_per_million=50.0,
+            output_price_per_million=50.0,
+            description="百川4旗舰模型，价格包含输入和输出（统一计费）",
             free_quota="新用户免费赠送金",
             context_window="32K"
         ))
@@ -147,9 +147,9 @@ class LLMProviderDatabase:
             provider="百川智能",
             model_name="baichuan4-turbo",
             api_endpoint="https://api.baichuan-ai.com/v1/chat/completions",
-            input_price_per_million=15.0,
-            output_price_per_million=0.0,
-            description="百川4 Turbo，价格包含输入和输出",
+            input_price_per_million=7.5,
+            output_price_per_million=7.5,
+            description="百川4 Turbo，价格包含输入和输出（统一计费）",
             free_quota="新用户免费赠送金",
             context_window="32K"
         ))
@@ -158,9 +158,9 @@ class LLMProviderDatabase:
             provider="百川智能",
             model_name="baichuan4-air",
             api_endpoint="https://api.baichuan-ai.com/v1/chat/completions",
-            input_price_per_million=0.98,
-            output_price_per_million=0.0,
-            description="百川4 Air，价格包含输入和输出",
+            input_price_per_million=0.49,
+            output_price_per_million=0.49,
+            description="百川4 Air，价格包含输入和输出（统一计费）",
             free_quota="新用户免费赠送金",
             context_window="32K"
         ))
@@ -169,9 +169,9 @@ class LLMProviderDatabase:
             provider="百川智能",
             model_name="baichuan3-turbo",
             api_endpoint="https://api.baichuan-ai.com/v1/chat/completions",
-            input_price_per_million=12.0,
-            output_price_per_million=0.0,
-            description="百川3 Turbo，价格包含输入和输出",
+            input_price_per_million=6.0,
+            output_price_per_million=6.0,
+            description="百川3 Turbo，价格包含输入和输出（统一计费）",
             free_quota="新用户免费赠送金",
             context_window="32K"
         ))
@@ -180,9 +180,9 @@ class LLMProviderDatabase:
             provider="百川智能",
             model_name="baichuan3-turbo-128k",
             api_endpoint="https://api.baichuan-ai.com/v1/chat/completions",
-            input_price_per_million=24.0,
-            output_price_per_million=0.0,
-            description="百川3 Turbo 128K版本，价格包含输入和输出",
+            input_price_per_million=12.0,
+            output_price_per_million=12.0,
+            description="百川3 Turbo 128K版本，价格包含输入和输出（统一计费）",
             free_quota="新用户免费赠送金",
             context_window="128K"
         ))
@@ -191,9 +191,9 @@ class LLMProviderDatabase:
             provider="百川智能",
             model_name="baichuan2-turbo",
             api_endpoint="https://api.baichuan-ai.com/v1/chat/completions",
-            input_price_per_million=8.0,
-            output_price_per_million=0.0,
-            description="百川2 Turbo，价格包含输入和输出",
+            input_price_per_million=4.0,
+            output_price_per_million=4.0,
+            description="百川2 Turbo，价格包含输入和输出（统一计费）",
             free_quota="新用户免费赠送金",
             context_window="32K"
         ))
